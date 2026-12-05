@@ -482,6 +482,18 @@
       .compare-table{font-size:.8rem}
       .compare-table th,.compare-table td{padding:8px 8px; word-break:break-word}
     }
+
+    /* Opinto-ohjaajien kokeilu */
+    .opo-pilot{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(18px,4vw,36px);padding:clamp(18px,3vw,32px);border:1px solid rgba(34,211,238,.32);border-radius:var(--radius);background:linear-gradient(125deg, var(--surface),var(--surface-alt));box-shadow:var(--shadow);}
+    .opo-pilot-media{margin:0;min-width:0;}
+    .opo-pilot-media img{width:100%;height:auto;display:block;border-radius:12px;}
+    .opo-pilot-media img[hidden]{display:none;}
+    .opo-pilot-kicker{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;}
+    .opo-pilot h2{color:var(--text);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;margin:0 0 12px;}
+    .opo-pilot p{margin:0 0 14px;}
+    .opo-pilot .opo-pilot-note{color:var(--muted);font-size:.9rem;margin:10px 0 0;}
+    .opo-pilot .btn{max-width:100%;height:auto;min-height:44px;white-space:normal;text-align:center;}
+    @media(max-width:760px){.opo-pilot{grid-template-columns:1fr;}.opo-pilot .btn{width:100%;justify-content:center;}}
   </style>
 </head>
 <body>
@@ -501,11 +513,13 @@
       <nav class="topnav lang-content active" data-lang="fi" aria-label="Sivusto">
         <a href="#aloita">Aloita</a>
         <a href="#kaavio">LxP</a>
+        <a href="/opinto-ohjaajille/">Opinto-ohjaajille</a>
         <a href="#yhteys">Yhteys</a>
       </nav>
       <nav class="topnav lang-content" data-lang="en" aria-label="Site">
         <a href="#aloita">Start</a>
         <a href="#kaavio">LxP</a>
+        <a href="/opinto-ohjaajille/">For counsellors</a>
         <a href="#yhteys">Contact</a>
       </nav>
       <div class="topbar-end">
@@ -597,6 +611,30 @@
 
   <main>
     <div class="wrap">
+      <!-- OPO pilot: remove this section and the two navigation links when recruitment closes. -->
+      <section class="section opo-pilot" id="opo-pilotti" aria-label="Yoro – Opinto-ohjaajien kokeilu">
+        <figure class="opo-pilot-media">
+          <img src="/opinto-ohjaajille/kampanja.webp" alt="" width="1200" height="675" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+          <img src="/yoro-logo.png" alt="Yoro" width="300" height="150" loading="lazy" hidden>
+        </figure>
+        <div class="lang-content active" data-lang="fi">
+          <p class="opo-pilot-kicker">Valtakunnallinen kokeilu</p>
+          <h2>Oletko opinto-ohjaaja?</h2>
+          <p>Auta nuoria löytämään oma suuntansa työelämässä. Etsimme 25 opinto-ohjaajaa kokeilemaan Yoroa opiskelijoiden kanssa.</p>
+          <p><strong>6 kk maksuton lisenssi.</strong></p>
+          <a class="btn primary" href="/opinto-ohjaajille/">Tutustu ja ilmoittaudu</a>
+          <p class="opo-pilot-note">Osallistujat valitaan ilmoittautumisjärjestyksessä.</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <p class="opo-pilot-kicker">Nationwide pilot in Finland</p>
+          <h2>Are you a guidance counsellor?</h2>
+          <p>Help young people find their direction in working life. We are looking for 25 guidance counsellors to try Yoro with their students.</p>
+          <p><strong>Free six-month licence.</strong></p>
+          <a class="btn primary" href="/opinto-ohjaajille/">Learn more and apply</a>
+          <p class="opo-pilot-note">Participants are selected in order of registration.</p>
+        </div>
+      </section>
+
       <section class="section" id="aloita">
         <h2 class="h2 lang-content active" data-lang="fi">Kolme tapaa aloittaa</h2>
         <h2 class="h2 lang-content" data-lang="en">Three ways to start</h2>
